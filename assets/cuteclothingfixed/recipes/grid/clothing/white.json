@@ -7,6 +7,6 @@
 		},
 		"width": 3,
 		"height": 1,
-		"output": { "type": "item", "code": "clothes-lowerbody-basic", "quantity": 1 }
+		"output": { "type": "item", "code": "clothes-lowerbody-white", "quantity": 1 }
 	}
 ]

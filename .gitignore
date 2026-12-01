@@ -1,7 +1,7 @@
 # Build outputs
 bin/
 obj/
-*.zip
+Releases/
 
 # IDE
 .vs/
