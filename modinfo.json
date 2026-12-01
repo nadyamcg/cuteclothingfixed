@@ -4,7 +4,7 @@
   "name": "[1.2x] Eldritch's Cute Clothing",
   "authors": ["Eldritch Sinner", "nadyamcg"],
   "description": "Adds cute outfits with improved compatibility and variant system",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "dependencies": {
     "game": "1.22.7"
   }
